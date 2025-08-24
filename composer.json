@@ -1,0 +1,18 @@
+{
+    "name": "digital-signature/system",
+    "description": "Digital Signature System with QR Code",
+    "require": {
+        "endroid/qr-code": "^4.0",
+        "endroid/qr-code-bundle": "^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "DigitalSignature\\": "classes/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "endroid/installer": true
+        }
+    }
+}
